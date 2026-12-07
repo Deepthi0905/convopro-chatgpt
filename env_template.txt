@@ -1,0 +1,7 @@
+# MongoDB Configuration
+MONGO_URL=mongodb://localhost:27017/
+MONGO_DB_NAME=convopro
+
+# Ollama Configuration
+OLLAMA_URL=http://localhost:11434
+OLLAMA_MODEL=your-model
